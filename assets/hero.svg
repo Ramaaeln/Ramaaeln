@@ -1,0 +1,137 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+     viewBox="0 0 800 410">
+
+  <defs>
+    <linearGradient id="bg" x2="1" y2="1">
+      <stop stop-color="#10141e"/>
+      <stop offset="1" stop-color="#080a10"/>
+    </linearGradient>
+
+    <linearGradient id="core" x2="1" y2="1">
+      <stop stop-color="#79efd5"/>
+      <stop offset=".5" stop-color="#558bff"/>
+      <stop offset="1" stop-color="#ae69ff"/>
+    </linearGradient>
+
+    <pattern id="grid" width="22" height="22"
+             patternUnits="userSpaceOnUse">
+      <circle cx="1" cy="1" r="1"
+              fill="#526078" opacity=".35"/>
+    </pattern>
+  </defs>
+
+  <rect width="800" height="410" rx="20"
+        fill="url(#bg)"/>
+  <rect width="800" height="410" rx="20"
+        fill="url(#grid)"/>
+
+  <!-- Operating system header -->
+  <rect x="22" y="20" width="756" height="37"
+        rx="10" fill="#1b202c" stroke="#30394a"/>
+
+  <circle cx="42" cy="38" r="5" fill="#fa758b"/>
+  <circle cx="58" cy="38" r="5" fill="#f6c66d"/>
+  <circle cx="74" cy="38" r="5" fill="#78e3bc"/>
+
+  <text x="400" y="43" text-anchor="middle"
+        fill="#9ca9bf" font-size="13"
+        font-family="monospace">
+    ramaaeln / developer-os
+  </text>
+
+  <text x="752" y="43" text-anchor="end"
+        fill="#79efd5" font-size="12"
+        font-family="monospace">
+    ● ONLINE
+  </text>
+
+  <!-- Developer identity -->
+  <text x="40" y="102" fill="#79efd5"
+        font-size="15" font-family="monospace"
+        letter-spacing="3">
+    SYSTEM / PROFILE
+  </text>
+
+  <text x="36" y="171" fill="#f5f7ff"
+        font-size="70" font-weight="900"
+        font-family="Arial, sans-serif"
+        letter-spacing="-3">
+    Ramaaeln
+  </text>
+
+  <text x="40" y="207" fill="#a9b7cf"
+        font-size="23" font-family="Arial, sans-serif">
+    Software Engineer
+  </text>
+
+  <text x="40" y="244" fill="#79efd5"
+        font-size="15" font-family="monospace">
+    BUILD. SHIP. EVOLVE.
+  </text>
+
+  <!-- Geometric core -->
+  <g transform="translate(610 175)">
+    <circle r="105" fill="none" stroke="#394460"
+            stroke-dasharray="3 7"/>
+
+    <ellipse rx="111" ry="42"
+             transform="rotate(-35)"
+             fill="none" stroke="#5e8bff"/>
+
+    <ellipse rx="111" ry="42"
+             transform="rotate(35)"
+             fill="none" stroke="#9b6cff"/>
+
+    <path d="M0 -76 L66 -38 L66 38
+             L0 76 L-66 38 L-66 -38 Z"
+          fill="#151e35" stroke="url(#core)"
+          stroke-width="3"/>
+
+    <path d="M0 -76 L0 0 L66 38
+             M0 0 L-66 38
+             M-66 -38 L0 0 L66 -38
+             M0 0 L0 76"
+          fill="none" stroke="url(#core)"
+          stroke-width="2"/>
+
+    <circle r="10" fill="#a4f7e8"/>
+    <circle cx="-86" cy="-48" r="5" fill="#81f9df"/>
+    <circle cx="89" cy="48" r="5" fill="#a47bff"/>
+  </g>
+
+  <!-- Development modules -->
+  <g font-family="Arial, sans-serif">
+    <rect x="28" y="293" width="242" height="89"
+          rx="12" fill="#1a202e" stroke="#344057"/>
+    <text x="43" y="320" fill="#79efd5"
+          font-size="14" font-family="monospace">
+      01 / WEB
+    </text>
+    <text x="43" y="352" fill="#f5f7ff"
+          font-size="20" font-weight="bold">
+      React · Next.js
+    </text>
+
+    <rect x="279" y="293" width="242" height="89"
+          rx="12" fill="#1a202e" stroke="#344057"/>
+    <text x="294" y="320" fill="#79a8ff"
+          font-size="14" font-family="monospace">
+      02 / MOBILE
+    </text>
+    <text x="294" y="352" fill="#f5f7ff"
+          font-size="20" font-weight="bold">
+      Flutter · Kotlin
+    </text>
+
+    <rect x="530" y="293" width="242" height="89"
+          rx="12" fill="#1a202e" stroke="#344057"/>
+    <text x="545" y="320" fill="#bd96ff"
+          font-size="14" font-family="monospace">
+      03 / BACKEND
+    </text>
+    <text x="545" y="352" fill="#f5f7ff"
+          font-size="20" font-weight="bold">
+      Node.js · SQL
+    </text>
+  </g>
+</svg>
